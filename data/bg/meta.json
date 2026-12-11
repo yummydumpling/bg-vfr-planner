@@ -1,0 +1,22 @@
+{
+  "source": "openAIP",
+  "sourceUrl": "https://www.openaip.net",
+  "licence": "CC BY-NC 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "attribution": "© openAIP contributors (openaip.net), CC BY-NC 4.0",
+  "fetchedAt": "2026-12-06T04:19:41.622Z",
+  "countries": [
+    "BG",
+    "RO",
+    "RS",
+    "MK",
+    "GR",
+    "TR"
+  ],
+  "counts": {
+    "airspaces": 472,
+    "airports": 121,
+    "reportingPoints": 99,
+    "navaids": 27
+  }
+}
